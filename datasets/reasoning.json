@@ -1,0 +1,17 @@
+[
+  {"problem": "A train travels 120 km in 2 hours. What is its speed in km/h?", "expected": "60"},
+  {"problem": "Apples cost $0.50 each. You buy 12 and pay with a $10 bill. How much change do you get?", "expected": "4"},
+  {"problem": "What is the next number in the sequence: 2, 4, 8, 16, ?", "expected": "32"},
+  {"problem": "A rectangle has length 8 and width 5. What is its area?", "expected": "40"},
+  {"problem": "If you flip a fair coin twice, what is the probability of two heads? Answer as a fraction.", "expected": "1/4"},
+  {"problem": "Three friends split a $87 bill equally. How much does each pay?", "expected": "29"},
+  {"problem": "What is the missing number? 3, 6, 11, 18, ?", "expected": "27"},
+  {"problem": "A bat and ball cost $1.10 total. The bat costs $1 more than the ball. How much does the ball cost in cents?", "expected": "5"},
+  {"problem": "If today is Wednesday, what day is it in 10 days?", "expected": "Saturday"},
+  {"problem": "What is 15% of 200?", "expected": "30"},
+  {"problem": "A function f(x) = 2x + 3. What is f(7)?", "expected": "17"},
+  {"problem": "How many 3-digit numbers can you form using digits 1, 2, 3 without repetition?", "expected": "6"},
+  {"problem": "A 40-litre container is 25% full. How many more litres are needed to fill it?", "expected": "30"},
+  {"problem": "What is the sum of angles in a triangle?", "expected": "180"},
+  {"problem": "If 5 workers build a wall in 6 days, how many days do 3 workers take? (same rate)", "expected": "10"}
+]

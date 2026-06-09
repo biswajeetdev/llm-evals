@@ -1,0 +1,22 @@
+[
+  {"question": "What is the capital of France?", "expected": "Paris"},
+  {"question": "Who wrote Hamlet?", "expected": "Shakespeare"},
+  {"question": "What year did World War II end?", "expected": "1945"},
+  {"question": "What is the chemical symbol for water?", "expected": "H2O"},
+  {"question": "How many planets are in the solar system?", "expected": "8"},
+  {"question": "Who painted the Mona Lisa?", "expected": "Leonardo da Vinci"},
+  {"question": "What is the atomic number of carbon?", "expected": "6"},
+  {"question": "What year was the first iPhone released?", "expected": "2007"},
+  {"question": "What is the square root of 144?", "expected": "12"},
+  {"question": "What programming language was created by Guido van Rossum?", "expected": "Python"},
+  {"question": "What is the freezing point of water in Celsius?", "expected": "0"},
+  {"question": "Which element has the symbol Au?", "expected": "Gold"},
+  {"question": "What is the tallest mountain in the world?", "expected": "Everest"},
+  {"question": "Who is credited with inventing the World Wide Web?", "expected": "Tim Berners-Lee"},
+  {"question": "What is the binary representation of decimal 10?", "expected": "1010"},
+  {"question": "What country has the most natural lakes?", "expected": "Canada"},
+  {"question": "What does HTTP stand for?", "expected": "HyperText Transfer Protocol"},
+  {"question": "What is the largest ocean?", "expected": "Pacific"},
+  {"question": "What is the time complexity of binary search?", "expected": "O(log n)"},
+  {"question": "What year did the Berlin Wall fall?", "expected": "1989"}
+]

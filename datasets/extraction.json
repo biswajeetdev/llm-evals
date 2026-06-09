@@ -1,0 +1,77 @@
+[
+  {
+    "text": "John Smith was born on March 15, 1990 in New York. He works as a software engineer at Acme Corp.",
+    "fields": ["name", "birth_year", "city", "job"],
+    "expected": {"name": "John Smith", "birth_year": "1990", "city": "New York", "job": "software engineer"}
+  },
+  {
+    "text": "Order #4821: 3x Wireless Headphones at $49.99 each, shipped to London, UK. Status: delivered.",
+    "fields": ["order_id", "quantity", "item", "price", "city", "status"],
+    "expected": {"order_id": "4821", "quantity": "3", "item": "Wireless Headphones", "price": "49.99", "city": "London", "status": "delivered"}
+  },
+  {
+    "text": "Meeting on 2024-03-20 at 2pm with Alice (alice@example.com) and Bob to discuss Q2 budget.",
+    "fields": ["date", "time", "attendees", "topic"],
+    "expected": {"date": "2024-03-20", "time": "2pm", "topic": "Q2 budget"}
+  },
+  {
+    "text": "Flight BA203 departs London Heathrow at 08:45 on June 5, arriving in New York JFK at 11:30.",
+    "fields": ["flight_number", "origin", "destination", "departure_time"],
+    "expected": {"flight_number": "BA203", "origin": "London Heathrow", "destination": "New York JFK", "departure_time": "08:45"}
+  },
+  {
+    "text": "Product: UltraBook Pro 14. RAM: 32GB. Storage: 1TB SSD. Price: $1299. In stock: yes.",
+    "fields": ["product", "ram", "storage", "price", "in_stock"],
+    "expected": {"product": "UltraBook Pro 14", "ram": "32GB", "storage": "1TB SSD", "price": "1299", "in_stock": "yes"}
+  },
+  {
+    "text": "Dr. Sarah Chen (MD, PhD) joined Riverside Hospital on January 10, 2019 as Head of Cardiology.",
+    "fields": ["name", "hospital", "start_date", "role"],
+    "expected": {"name": "Sarah Chen", "hospital": "Riverside Hospital", "start_date": "January 10, 2019", "role": "Head of Cardiology"}
+  },
+  {
+    "text": "Bug report: NullPointerException in UserService.java at line 142. Severity: critical. Reporter: dev@team.com.",
+    "fields": ["error_type", "file", "line", "severity"],
+    "expected": {"error_type": "NullPointerException", "file": "UserService.java", "line": "142", "severity": "critical"}
+  },
+  {
+    "text": "Rent: $2,400/month. Deposit: $4,800. Available from: August 1, 2024. Bedrooms: 2. Pets: no.",
+    "fields": ["rent", "deposit", "available_from", "bedrooms", "pets_allowed"],
+    "expected": {"rent": "2400", "deposit": "4800", "available_from": "August 1, 2024", "bedrooms": "2", "pets_allowed": "no"}
+  },
+  {
+    "text": "Transaction: DEBIT $342.50 from account 4892 on 2024-02-14 at 15:22. Merchant: Amazon.com.",
+    "fields": ["type", "amount", "account", "date", "merchant"],
+    "expected": {"type": "DEBIT", "amount": "342.50", "account": "4892", "date": "2024-02-14", "merchant": "Amazon.com"}
+  },
+  {
+    "text": "Paper: 'Attention Is All You Need'. Authors: Vaswani et al. Published: NeurIPS 2017. Citations: 50000+.",
+    "fields": ["title", "venue", "year"],
+    "expected": {"title": "Attention Is All You Need", "venue": "NeurIPS", "year": "2017"}
+  },
+  {
+    "text": "Support ticket #T-9921: Login fails after password reset. User: mike@corp.com. Priority: high. Assigned: support-team-2.",
+    "fields": ["ticket_id", "issue", "user", "priority"],
+    "expected": {"ticket_id": "T-9921", "issue": "Login fails after password reset", "user": "mike@corp.com", "priority": "high"}
+  },
+  {
+    "text": "Recipe: Chocolate Cake. Prep time: 20 min. Cook time: 35 min. Servings: 8. Calories per serving: 380.",
+    "fields": ["name", "prep_time", "cook_time", "servings", "calories"],
+    "expected": {"name": "Chocolate Cake", "prep_time": "20 min", "cook_time": "35 min", "servings": "8", "calories": "380"}
+  },
+  {
+    "text": "GitHub repo: biswajeetdev/llm-router. Stars: 142. Forks: 23. Primary language: Python. License: MIT.",
+    "fields": ["repo", "stars", "language", "license"],
+    "expected": {"repo": "biswajeetdev/llm-router", "stars": "142", "language": "Python", "license": "MIT"}
+  },
+  {
+    "text": "Job posting: Senior ML Engineer at DeepMind, London. Salary: £120k-£160k. Remote: hybrid. Deadline: 2024-04-30.",
+    "fields": ["title", "company", "city", "salary_range", "remote_policy"],
+    "expected": {"title": "Senior ML Engineer", "company": "DeepMind", "city": "London", "remote_policy": "hybrid"}
+  },
+  {
+    "text": "Event: PyCon India 2024. Date: September 20-22, 2024. Location: Bangalore. Registration fee: ₹2000.",
+    "fields": ["event", "start_date", "location", "fee"],
+    "expected": {"event": "PyCon India 2024", "start_date": "September 20", "location": "Bangalore", "fee": "2000"}
+  }
+]
